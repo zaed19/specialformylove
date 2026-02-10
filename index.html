@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special For An important part of my life 💕</title>
+
+<!-- Google Fonts - Tulisan Tegak Bersambung -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', 'Segoe UI', cursive;
+
+  /* Background Foto */
+  background: url("bg1.jpg") no-repeat center center fixed;
+  background-size: cover;
+
+  /* Biar konten tetap kebaca */
+  position: relative;
+  overflow: hidden;
+}
+.title-love {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  letter-spacing: 2px;
+  font-weight: normal;
+  color: #b85b00;
+  text-shadow: 0 3px 10px rgba(184, 91, 0, 0.4);
+}
+
+.subtitle-love {
+  font-family: 'Dancing Script', cursive;
+  font-size: 20px;
+  color: #7a4a00;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-style: normal;
+}
+
+.btn-love {
+  font-family: 'Dancing Script', cursive;
+  font-size: 18px;
+}
+
+
+/* Floating Hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: rgba(255,255,255,0.8);
+  font-size: 20px;
+  animation: floatUp linear forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Container */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+/* Pages */
+.page {
+  display: none;
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 25px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(255, 225, 0, 0.3);
+  animation: pop 0.6s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+@keyframes pop {
+  from { transform: scale(0.85); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Headings */
+h1, h2 {
+  color: #ff882d;
+  text-shadow: 0 2px 5px rgba(255, 162, 0, 0.345);
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #ffac4d, #ffab7e);
+  border: none;
+  border-radius: 30px;
+  padding: 12px 25px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  box-shadow: 0 5px 15px rgba(253, 152, 10, 0.4);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(255,0,100,0.6);
+}
+
+/* Page 1 */
+.main-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 25px;
+  object-fit: cover;
+  border: 6px solid #ffd1e1;
+  margin: 20px 0;
+  box-shadow: 0 0 25px rgba(255,100,150,0.6);
+}
+
+/* Page 2 - Paper + typing */
+.paper {
+  background: #fff0f6;
+  border: 2px dashed #ff9ec4;
+  border-radius: 15px;
+  padding: 20px;
+  font-family: 'Courier New', monospace;
+
+  /* TAMBAHAN PENTING */
+  max-height: 280px;      /* tinggi maksimal kertas */
+  overflow-y: auto;      /* aktifkan scroll vertikal */
+  scroll-behavior: smooth;
+
+  text-align: left;
+  line-height: 1.7;
+  white-space: pre-line;
+}
+
+
+/* Page 3 - Photobooth */
+.photobooth {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.photobooth img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 4px solid #ffd1e1;
+  box-shadow: 0 0 15px rgba(255,100,150,0.4);
+/* ANIMASI TIMBUL */
+  opacity: 0;
+  transform: scale(0.8) translateY(20px);
+  animation: popIn 0.8s ease forwards;
+}
+
+/* Delay biar satu-satu */
+.photobooth img:nth-child(1) { animation-delay: 0.3s; }
+.photobooth img:nth-child(2) { animation-delay: 0.9s; }
+.photobooth img:nth-child(3) { animation-delay: 1.5s; }
+.photobooth img:nth-child(4) { animation-delay: 2.1s; }
+
+@keyframes popIn {
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+
+}
+
+/* Page 4 */
+.sticker {
+  font-size: 60px;
+  margin-bottom: 10px;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .main-photo { width: 160px; height: 160px; }
+  .photobooth img { height: 110px; }
+}
+#fotostiker {
+  width: 180px;
+  max-width: 70%;
+  margin: 15px auto 20px;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 80, 150, 0.6);
+  animation: glow 2s infinite alternate;
+}
+
+.subtitle {
+  color: #ff4d8d;
+  font-size: 15px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 15px rgba(255, 80, 150, 0.4);
+  }
+  to {
+    box-shadow: 0 0 35px rgba(255, 80, 150, 0.9);
+  }
+  body, p, button {
+  font-family: 'Dancing Script', cursive !important;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive !important;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- Music -->
+<audio id="bgMusic" src="springnow.mpeg" loop></audio>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1> For my thiraakk🦕🌟</h1>
+  <img src="bunga.gif" id="fotostiker" alt="Love Sticker"/>
+  <p>愛する未来の妻へ </p>
+  <button onclick="startValentine()">Mulai 🫶 </button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h2>From my hwajaiii 💌</h2>
+  <div class="paper" id="typingText"></div>
+  <button onclick="nextPage(3)">Selanjutnya ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h2>Our Memories 📸</h2>
+  <div class="photobooth">
+    <img src="sygg1.jpeg">
+    <img src="sygg2.jpeg">
+    <img src="mine.jpg">
+    <img src="syggg.jpeg">
+  </div>
+  <button onclick="nextPage(4)">Selanjutnya ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <img src="cilukba.gif" id="fotostiker" alt="Love Sticker"/>
+  <h2>Forr Youuu, My Loveee 💕</h2>
+  <p>
+    Thank you for being the most beautiful chapter of my life.
+May our love always dance with laughter,
+glow with warmth,
+and bloom with endless happiness.
+
+No matter how hard the days may be,
+remember that you are strong, you are loved,
+and you are never alone.
+Keep going, keep shining — I am always cheering for you. 
+    <br><br>
+    Happy Valentine Day And Today is a special day…
+but not only today...
+Every day with you is a special day.You are incredibly important to me.      
+    I love you forever ❤️
+  </p>
+  <button onclick="nextPage(1)">Ulangi 💞</button>
+</div>
+
+</div>
+
+<script>
+/* PAGE CONTROL */
+function nextPage(num) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page' + num).classList.add('active');
+}
+
+/* START + MUSIC + TYPING */
+const text = `SYGGGG...\nI truly care about you and I love you so much.\n
+May you always be blessed with a long life, good health, and a happy heart.\n\nWhatever you are doing and whatever you are facing,
+may you always be given smooth paths, ease, strength, and success in every step you take. Aamiin.\n\nMay more and more good things come into your life in the days ahead,
+unexpected happiness, abundant blessings, and smiles that never leave your face.\n\nThank you for being the most beautiful part of my life. \nI will always be here for you, to support you, to stand by your side, and to love you,
+today, tomorrow, and forever. ❤️`;
+
+let index = 0;
+function startValentine() {
+  nextPage(2);
+
+  const music = document.getElementById('bgMusic');
+  music.play().catch(()=>{});
+
+  const typingEl = document.getElementById('typingText');
+  typingEl.innerHTML = "";
+  index = 0;
+
+  const typingInterval = setInterval(() => {
+    if (index < text.length) {
+      typingEl.innerHTML += text.charAt(index);
+      index++;
+    } else {
+      clearInterval(typingInterval);
+    }
+  }, 60);
+}
+
+/* FLOATING HEARTS */
+function createHeart() {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerHTML = '💖';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.fontSize = (16 + Math.random() * 20) + 'px';
+  heart.style.animationDuration = (4 + Math.random() * 4) + 's';
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 8000);
+}
+/* FLOATING STARS */
+function createStar() {
+  const star = document.createElement('div');
+  heart.className = 'star';
+  heart.innerHTML = '🌟';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.fontSize = (16 + Math.random() * 20) + 'px';
+  heart.style.animationDuration = (4 + Math.random() * 4) + 's';
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 8000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
